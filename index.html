@@ -1,0 +1,387 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Shemaan Wajid | Portfolio</title>
+
+    <style>
+
+        /* GENERAL SETTINGS */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #100909;
+            color: white;
+            line-height: 1.7;
+        }
+
+        /* HEADER */
+
+        header {
+            background: linear-gradient(135deg, #250707, #8b0000, #170707);
+            text-align: center;
+            padding: 50px 20px;
+            border-bottom: 3px solid #ff3344;
+        }
+
+        header h1 {
+            font-size: 42px;
+            margin: 15px 0 5px;
+            letter-spacing: 2px;
+        }
+
+        header h3 {
+            color: #ff6673;
+            font-size: 20px;
+        }
+
+        header p {
+            color: #dddddd;
+            margin-top: 8px;
+        }
+
+        /* PROFILE PICTURE */
+
+        .profile-container {
+            width: 170px;
+            height: 170px;
+            margin: auto;
+            border-radius: 50%;
+            padding: 5px;
+            background: #ff3344;
+            box-shadow: 0 0 25px rgba(255, 40, 60, 0.5);
+        }
+
+        .profile-img {
+            width: 100%;
+            height: 100%;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid #250707;
+            display: block;
+        }
+
+        /* NAVIGATION */
+
+        nav {
+            margin-top: 25px;
+        }
+
+        nav a {
+            display: inline-block;
+            color: white;
+            text-decoration: none;
+            padding: 9px 15px;
+            margin: 5px;
+            border-radius: 25px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            background: #ff3344;
+            color: white;
+        }
+
+        /* MAIN SECTIONS */
+
+        section {
+            background: #211313;
+            width: 85%;
+            max-width: 1000px;
+            margin: 30px auto;
+            padding: 30px;
+            border-radius: 15px;
+            border: 1px solid #57252b;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+            transition: 0.3s;
+        }
+
+        section:hover {
+            border-color: #ff3344;
+            transform: translateY(-3px);
+        }
+
+        h2 {
+            color: #ff4d5a;
+            font-size: 26px;
+            margin-bottom: 18px;
+            border-bottom: 2px solid #a51c30;
+            padding-bottom: 10px;
+        }
+
+        /* LISTS */
+
+        ul {
+            padding-left: 25px;
+        }
+
+        li {
+            margin-bottom: 12px;
+            color: #dddddd;
+        }
+
+        li::marker {
+            color: #ff3344;
+        }
+
+        /* CONTACT LINKS */
+
+        #contact a {
+            color: #ff6673;
+            text-decoration: none;
+        }
+
+        /* FOOTER */
+
+        footer {
+            background: #250707;
+            text-align: center;
+            padding: 22px;
+            border-top: 2px solid #ff3344;
+            color: #dddddd;
+        }
+
+        /* RESPONSIVE DESIGN */
+
+        @media (max-width: 600px) {
+
+            header h1 {
+                font-size: 30px;
+            }
+
+            .profile-container {
+                width: 140px;
+                height: 140px;
+            }
+
+            nav a {
+                margin: 4px;
+                padding: 8px 10px;
+            }
+
+            section {
+                width: 94%;
+                padding: 20px;
+            }
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header>
+
+        <div class="profile-container">
+
+            <img src="profile.jpg"
+                 alt="Shemaan Wajid Profile Picture"
+                 class="profile-img">
+
+        </div>
+
+        <h1>Shemaan Wajid</h1>
+
+        <h3>Electrical Engineering Student</h3>
+
+        <p>Institute of Space Technology, Islamabad</p>
+
+        <nav>
+            <a href="#about">About Me</a>
+            <a href="#education">Education</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#workshops">Workshops</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+    </header>
+
+
+    <!-- ABOUT ME -->
+
+    <section id="about">
+
+        <h2>About Me</h2>
+
+        <p>
+            Hello! My name is Shemaan Wajid.
+            I am a BS Electrical Engineering student
+            at the Institute of Space Technology (IST),
+            Islamabad.
+
+            I am passionate about technology,
+            engineering, web development and
+            learning new skills. I enjoy exploring
+            modern technologies and developing
+            creative solutions to technical problems.
+        </p>
+
+    </section>
+
+
+    <!-- EDUCATION -->
+
+    <section id="education">
+
+        <h2>Educational Background</h2>
+
+        <ul>
+
+            <li>
+                BS Electrical Engineering -
+                Institute of Space Technology,
+                Islamabad (2026-2030)
+            </li>
+
+            <li>
+                Intermediate (2026)
+            </li>
+
+            <li>
+                Matriculation
+            </li>
+
+        </ul>
+
+    </section>
+
+
+    <!-- SKILLS -->
+
+    <section id="skills">
+
+        <h2>Skills and Interests</h2>
+
+        <ul>
+
+            <li>Basic HTML and CSS</li>
+
+            <li>Web Designing and Development</li>
+
+            <li>Microsoft Word, Excel and PowerPoint</li>
+
+            <li>Basic Computer Programming</li>
+
+            <li>Problem Solving and Critical Thinking</li>
+
+            <li>French and Turkish Languages</li>
+
+            <li>Electrical and Electronic Systems</li>
+
+            <li>Computer Fundamentals</li>
+
+        </ul>
+
+    </section>
+
+
+    <!-- PROJECTS -->
+
+    <section id="projects">
+
+        <h2>Projects and Achievements</h2>
+
+        <ul>
+
+            <li>
+                Personal Portfolio Website using HTML and CSS
+            </li>
+
+            <li>
+                ICT Academic Assignments and Projects
+            </li>
+
+            <li>
+                Microsoft Excel and PowerPoint Projects
+            </li>
+
+            <li>
+                ICAT Competition - Third Position at School Level
+            </li>
+
+            <li>
+                Mathematics and English Certificates
+            </li>
+
+        </ul>
+
+    </section>
+
+
+    <!-- WORKSHOPS -->
+
+    <section id="workshops">
+
+        <h2>Workshops and Learning Activities</h2>
+
+        <ul>
+
+            <li>
+                Introduction to Web Development
+                (HTML and CSS Self-Learning)
+            </li>
+
+            <li>
+                Basic Computer and Digital Skills
+                (Independent Learning)
+            </li>
+
+            <li>
+                Electrical Engineering Fundamentals
+                (Academic Learning)
+            </li>
+
+        </ul>
+
+    </section>
+
+
+    <!-- CONTACT -->
+
+    <section id="contact">
+
+        <h2>Contact Information</h2>
+
+        <p>Email: pubgbroo83@gmail.com</p>
+
+        <p>Location: Islamabad, Pakistan</p>
+
+        <p>Institute: IST Islamabad</p>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>
+            © 2026 Shemaan Wajid |
+            Personal Portfolio
+        </p>
+
+        <p>Designed with HTML and CSS</p>
+
+    </footer>
+
+</body>
+
+</html>
